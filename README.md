@@ -2,6 +2,10 @@
 
 A polished product-catalog storefront built with Next.js and TypeScript.
 
+Live site: https://vutukuriruthwik25-byte.github.io/shipyard/
+
+Lighthouse Performance: 100 (mobile, PageSpeed Insights, December 1, 2026)
+
 ## What it includes
 
 - Typed product data with eight products.
