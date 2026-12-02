@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shipyard.example.com"),
+  metadataBase: new URL("https://vutukuriruthwik25-byte.github.io/shipyard/"),
   title: { default: "ShipYard - Gear for Makers", template: "%s | ShipYard" },
   description: "A polished catalog for gear that keeps up with you.",
   openGraph: { siteName: "ShipYard", type: "website" },
